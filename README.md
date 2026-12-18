@@ -14,9 +14,6 @@ It helps managers monitor Business Development Managers (BDMs), track retail out
 
 ---
 
-## Dashboard Preview
-
-![FieldTrack Dashboard](docs/dashboard.png)
 
 ---
 
